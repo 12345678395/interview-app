@@ -1,0 +1,16 @@
+
+{
+  "name": "interview-project-final",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix interview-app\" \"npm start --prefix interview-backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
